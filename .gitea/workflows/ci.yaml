@@ -57,4 +57,4 @@ jobs:
 
       # The pinned Hassfest image is linux/amd64. Mac Studio runs it through emulation.
       - name: Run Hassfest
-        uses: docker://ghcr.io/home-assistant/hassfest@sha256:25e4b0e52fea78c037b562b2d68772e7c7d7418c2aa90847b7b0df0dcab63a8e
+        uses: docker://ghcr.io/home-assistant/hassfest@sha256:2b2ebf97103d699b1f11373a338ff65e0d414cf69b2db15325d4ece0f79a9aa6
